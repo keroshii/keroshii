@@ -1,6 +1,6 @@
 ##  dont mind this is a wip
 
 
-![image alt](https://github.com/keroshii/keroshii/blob/f01f29539fa99612c8d30d662acc0fb830008ef0/sorrylowbudg.png)
+![image alt](https://github.com/keroshii/keroshii/blob/cd4e9132ec1788804588da45cecfe8d6a690d05c/Untitled704_20261206123107.png)
 
 ▶• ılıılıılılııııııilıılı. 
