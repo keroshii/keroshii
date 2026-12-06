@@ -1,6 +1,6 @@
-##  👋𖠌
+##  dont mind this is a wip
 
 
-![image alt](https://github.com/keroshii/keroshii/blob/b3ddf65d4ef6a4f33cf74e36790f9062c31a09bb/testleslie.png)
+![image alt](https://github.com/keroshii/keroshii/blob/f01f29539fa99612c8d30d662acc0fb830008ef0/sorrylowbudg.png)
 
 ▶• ılıılıılılııııııilıılı. 
